@@ -872,5 +872,9 @@
       ],
       "conclusion": "L'évaluation empirique de la crème microfluidisante INCELLDERM Radiansome 100 au Canada démontre une formulation robuste avec une gestion supérieure de la texture et des capacités efficaces de réparation de la barrière, particulièrement valorisées par les segments aisés et B2B. Cependant, le NPS négatif met en évidence des points de friction significatifs liés à la justification du prix et à la notoriété de la marque. Le succès sur le marché canadien dépend de la traduction de la supériorité technique en confiance concrète du consommateur grâce à des preuves cliniques localisées et des campagnes éducatives ciblées répondant aux besoins de microclimat saisonnier. En tirant parti de sa forte performance en occlusion hivernale et en finition non grasse, RIMAN peut affiner sa stratégie régionale pour surmonter les barrières d'adoption initiale et atteindre une croissance durable."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
